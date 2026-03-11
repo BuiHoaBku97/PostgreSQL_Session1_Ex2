@@ -1,0 +1,35 @@
+1...
+
+Customer
+customer_id (PK)
+fullname
+email
+phone
+address
+
+Product
+product_id (PK)
+product_name
+price
+description
+type
+
+Order
+order_id (PK)
+order_date
+total
+status
+customer_id (FK)
+staff_id (FK)
+
+OrderDetail
+quantity
+unit_price
+product_id (FK)
+order_id (FK)
+
+Staff
+staff_id (PK)
+fullname
+position
+join_date
